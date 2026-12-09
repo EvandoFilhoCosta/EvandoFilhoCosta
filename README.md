@@ -20,7 +20,7 @@
 
 ## 👋 Sobre mim
 
-Sou **Evando**, de João Pessoa (PB). Formado em **Análise e Desenvolvimento de Sistemas**, venho de **5 anos como artista 3D de visualização arquitetônica**: co-fundei e fui CEO da **[Preview Pictures Animation Studios](https://ppastudio.com.br)**, onde produzimos renders, animações, maquetes eletrônicas e tours virtuais 360° para lançamentos imobiliários (incluindo um projeto premiado internacionalmente).
+Sou **Evando**, de João Pessoa (PB). Formado em **Análise e Desenvolvimento de Sistemas** e em **Transações Imobiliárias**, venho de **5 anos como artista 3D de visualização arquitetônica**: co-fundei e fui CEO da **[Preview Pictures Animation Studios](https://ppastudio.com.br)**, onde produzimos renders, animações, maquetes eletrônicas e tours virtuais 360° para lançamentos imobiliários (incluindo um projeto premiado internacionalmente).
 
 Meu primeiro contato com código foi aos 13 anos, montando servidor privado de Tibia (Lua, SQL, abrir porta no roteador 😅). Hoje desenvolvo no estilo **vibe coding**, aprendendo na prática: cada projeto me ensinou algo novo, de banco de dados e autenticação a tempo real, streaming e automação.
 
@@ -44,7 +44,7 @@ Meu primeiro contato com código foi aos 13 anos, montando servidor privado de T
 <p align="center"><img src="assets/tech-3d.svg" alt="3ds Max, V-Ray, Corona, Blender, Unreal, Unity, Photoshop, 3DVista" /></p>
 
 <p align="center"><b>IA e automação</b></p>
-<p align="center"><img src="assets/tech-ia.svg" alt="Stable Diffusion, n8n, Claude" /></p>
+<p align="center"><img src="assets/tech-ia.svg" alt="Claude, ChatGPT, Gemini, Copilot, Nano Banana, Firefly, Kling AI, Stable Diffusion, n8n e muitas outras" /></p>
 
 ---
 

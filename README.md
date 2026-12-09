@@ -35,10 +35,13 @@ Meu primeiro contato com código foi aos 13 anos, montando servidor privado de T
 <p align="center"><i>Não é uma lista de "domino tudo": é o que de fato apareceu nos projetos que construí até aqui.</i></p>
 
 <p align="center"><b>Código</b></p>
-<p align="center"><img src="assets/tech-codigo.svg" alt="TypeScript, JavaScript, React, Next.js, Node.js, Tailwind, Python, Lua, C++, C#" /></p>
+<p align="center"><img src="assets/tech-codigo.svg" alt="TypeScript, JavaScript, React, Next.js, Node.js, Tailwind, Python, Lua, C++, C#, PHP" /></p>
 
-<p align="center"><b>Banco, deploy e ferramentas</b></p>
-<p align="center"><img src="assets/tech-infra.svg" alt="Supabase, PostgreSQL, Vercel, Cloudflare, Linux, Git, GitHub, Expo" /></p>
+<p align="center"><b>Bancos de dados</b></p>
+<p align="center"><img src="assets/tech-bancos.svg" alt="Supabase, PostgreSQL, MySQL, phpMyAdmin" /></p>
+
+<p align="center"><b>Deploy, hospedagem e ferramentas</b></p>
+<p align="center"><img src="assets/tech-infra.svg" alt="Vercel, Hostinger, Cloudflare, Linux, Git, GitHub, Expo" /></p>
 
 <p align="center"><b>3D, render e imagem</b></p>
 <p align="center"><img src="assets/tech-3d.svg" alt="3ds Max, V-Ray, Corona, Blender, Unreal, Unity, Photoshop, 3DVista" /></p>

@@ -30,7 +30,9 @@ Meu primeiro contato com código foi aos 13 anos, montando servidor privado de T
 
 ---
 
-## 🧰 Tecnologias e ferramentas
+## 🧰 Tecnologias e ferramentas que já usei nos meus projetos
+
+<p align="center"><i>Não é uma lista de "domino tudo": é o que de fato apareceu nos projetos que construí até aqui.</i></p>
 
 <p align="center"><b>Código</b></p>
 <p align="center"><img src="assets/tech-codigo.svg" alt="TypeScript, JavaScript, React, Next.js, Node.js, Tailwind, Python, Lua, C++, C#" /></p>

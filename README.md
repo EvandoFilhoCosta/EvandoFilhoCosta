@@ -44,10 +44,10 @@ Meu primeiro contato com código foi aos 13 anos, montando servidor privado de T
 <p align="center"><img src="assets/tech-infra.svg" alt="Vercel, Hostinger, Cloudflare, Linux, Git, GitHub, Expo" /></p>
 
 <p align="center"><b>3D, render e imagem</b></p>
-<p align="center"><img src="assets/tech-3d.svg" alt="3ds Max, V-Ray, Corona, Blender, Unreal, Unity, Photoshop, 3DVista" /></p>
+<p align="center"><img src="assets/tech-3d.svg" alt="3ds Max, SketchUp, V-Ray, Corona, Blender, Unreal, Unity, Photoshop, 3DVista" /></p>
 
 <p align="center"><b>IA e automação</b></p>
-<p align="center"><img src="assets/tech-ia.svg" alt="Claude, ChatGPT, Gemini, Copilot, Nano Banana, Firefly, Kling AI, Stable Diffusion, n8n e muitas outras" /></p>
+<p align="center"><img src="assets/tech-ia.svg" alt="Claude, ChatGPT, Gemini, Copilot, Nano Banana, Firefly, ElevenLabs, Stable Diffusion, n8n e muitas outras" /></p>
 
 ---
 
